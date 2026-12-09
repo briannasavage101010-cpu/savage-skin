@@ -21,7 +21,7 @@ export function svgBottle(product, index) {
       <stop offset="0" stop-color="#1a1a26" stop-opacity="0.5"/>
       <stop offset="0.35" stop-color="#3a3a52" stop-opacity="0.85"/>
       <stop offset="0.55" stop-color="#1a1a26" stop-opacity="0.9"/>
-      <stop offset="1" stop-color="#0a0a14" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#2A1519" stop-opacity="0.95"/>
     </linearGradient>
     <linearGradient id="gradSerum-${id}" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="${serumLight}" stop-opacity="0.85"/>
@@ -124,7 +124,7 @@ export function renderProductCard(product, index, _liveData = null) {
   const stepNum = product.step.split(' ')[0];
   const stepLabel = product.step.split('·')[1]?.trim() || product.step;
   return `
-    <div class="product-card reveal d${index + 1}" data-product="${product.slug}" data-handle="${product.handle}" style="--accent:${product.accent || '#ff2d95'}">
+    <div class="product-card reveal d${index + 1}" data-product="${product.slug}" data-handle="${product.handle}" style="--accent:${product.accent || '#B0505B'}">
       <a class="product-visual" href="${detailUrl}" aria-label="View ${product.name}">
         <div class="float-chip"><span class="chip-step">${stepNum}</span> ${stepLabel}</div>
         <div class="float-chip right tag-chip">Coming soon</div>

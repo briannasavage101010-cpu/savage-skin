@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Where should we ship it? — Savage Skin</title>
+<title>Where should we ship it? | Savage Skin</title>
 <meta name="description" content="Tell us where your Lip Pod should go, then finish your preorder on Stripe." />
 <meta name="robots" content="noindex, follow" />
 <link rel="canonical" href="https://savageskincare.com/preorder/" />
-<meta property="og:title" content="Preorder the Lip Pod — Savage Skin" />
+<meta property="og:title" content="Preorder the Lip Pod | Savage Skin" />
 <meta property="og:description" content="Tell us where it ships, then pay $24 on Stripe." />
 <meta property="og:type" content="website" />
 <link rel="icon" type="image/png" href="/logo.png" />
@@ -17,9 +17,9 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{
-  --bg:#f7f3ed; --surface:#ffffff; --line:rgba(10,10,18,.08); --line2:rgba(10,10,18,.16);
-  --ink:#0a0a14; --dim:#4a4858; --mute:#6b6878;
-  --neon:#ff2d95; --cyan:#00f0ff; --violet:#b026ff; --lip:#D4537E; --gold:#e5c26b;
+  --bg:#F7EAE4; --surface:#ffffff; --line:rgba(10,10,18,.08); --line2:rgba(10,10,18,.16);
+  --ink:#2A1519; --dim:#5A4045; --mute:#6E5156;
+  --neon:#B0505B; --cyan:#F0B5B4; --violet:#A9705F; --lip:#B0505B; --gold:#e5c26b;
   --serif:'Schibsted Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; --sans:'Schibsted Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; --mono:'Schibsted Grotesk',system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
 }
 html{scroll-behavior:smooth}
@@ -27,8 +27,8 @@ body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-weight:4
 a{color:inherit;text-decoration:none}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
 .bg-mesh{position:fixed;inset:-10%;z-index:0;pointer-events:none;filter:blur(40px);
-  background:radial-gradient(40% 40% at 18% 12%,rgba(255,45,149,.13),transparent 70%),
-  radial-gradient(42% 42% at 84% 78%,rgba(176,38,255,.11),transparent 70%)}
+  background:radial-gradient(40% 40% at 18% 12%,rgba(176,80,91,.13),transparent 70%),
+  radial-gradient(42% 42% at 84% 78%,rgba(169,112,95,.11),transparent 70%)}
 .layer{position:relative;z-index:5}
 nav.top{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;
   padding:16px 24px;background:rgba(247,243,237,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
@@ -45,8 +45,6 @@ section{padding:44px 0 56px}
 .hero{padding:46px 0 6px;text-align:center}
 .pill{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:11px;letter-spacing:.09em;
   text-transform:uppercase;border:1px solid var(--line2);border-radius:999px;padding:8px 15px;color:var(--dim);background:rgba(255,255,255,.6);font-weight:600}
-.pill .dot{width:7px;height:7px;border-radius:50%;background:var(--neon);box-shadow:0 0 0 0 rgba(255,45,149,.6);animation:pulse 1.8s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,45,149,.55)}70%{box-shadow:0 0 0 12px rgba(255,45,149,0)}100%{box-shadow:0 0 0 0 rgba(255,45,149,0)}}
 h1{font-family:var(--serif);font-weight:800;font-size:clamp(34px,5.6vw,60px);line-height:1;letter-spacing:-.03em;margin:18px 0 14px}
 h1 em{font-style:normal;color:var(--neon)}
 .sub{font-size:16.5px;color:var(--dim);max-width:33em;margin:0 auto;line-height:1.6}
@@ -70,8 +68,8 @@ h1 em{font-style:normal;color:var(--neon)}
 .consent input{margin-top:2px;width:18px;height:18px;flex-shrink:0;accent-color:var(--neon)}
 .consent a{color:var(--neon);text-decoration:underline}
 .submit{width:100%;margin-top:6px;border:none;background:var(--neon);color:#fff;font-weight:700;font-size:15px;letter-spacing:.04em;
-  padding:17px;border-radius:999px;cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s,opacity .2s;box-shadow:0 6px 21px rgba(255,45,149,.135)}
-.submit:hover{transform:translateY(-2px);box-shadow:0 10px 29px rgba(255,45,149,.18)}
+  padding:17px;border-radius:999px;cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s,opacity .2s;box-shadow:0 6px 21px rgba(176,80,91,.135)}
+.submit:hover{transform:translateY(-2px);box-shadow:0 10px 29px rgba(176,80,91,.18)}
 .submit[disabled]{opacity:.6;cursor:default;transform:none}
 .fine{display:block;color:var(--mute);font-size:11.5px;margin-top:12px;line-height:1.55}
 .fine a{color:var(--neon);text-decoration:underline}
@@ -109,7 +107,7 @@ footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mute);font-si
 
 /* Nav call to action — inlined because this page is self-contained. */
 .nav-cart{font-family:var(--mono);font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:#fff;background:var(--neon);
-  padding:10px 16px;border-radius:999px;white-space:nowrap;box-shadow:0 4px 14px rgba(255,45,149,.126);font-weight:600}
+  padding:10px 16px;border-radius:999px;white-space:nowrap;box-shadow:0 4px 14px rgba(176,80,91,.126);font-weight:600}
 @media (max-width:960px){
   nav.top{gap:12px}
   .brand{font-size:17px;min-width:0}
@@ -138,7 +136,7 @@ em,i,cite,dfn{font-style:normal}
     <a href="/founders/">Story</a>
     <a href="/faq/">FAQ</a>
   </div>
-  <a href="https://savageskincare-store.myshopify.com/cart/53828394680685:1" class="nav-cart">Preorder &mdash; $24</a>
+  <a href="https://savageskincare-store.myshopify.com/cart/53828394680685:1" class="nav-cart">Preorder for $24</a>
 </nav>
 
 <div class="pdp-crumb">
@@ -151,9 +149,9 @@ em,i,cite,dfn{font-style:normal}
 
 <header class="hero">
   <div class="wrap">
-    <span class="pill"><span class="dot"></span> Step 1 of 2</span>
+    <span class="pill">Step 1 of 2</span>
     <h1>Where should we <em>ship it?</em></h1>
-    <p class="sub">Payment happens on Stripe in a second — but Stripe won't ask for your address, so we need it here first. Takes about twenty seconds.</p>
+    <p class="sub">Payment happens on Stripe in a second. But Stripe won't ask for your address, so we need it here first. Takes about twenty seconds.</p>
     <div class="rail" aria-hidden="true">
       <span class="s on"><b>1</b> Shipping address</span>
       <span class="bar"></span>
@@ -174,7 +172,7 @@ em,i,cite,dfn{font-style:normal}
           </div>
 
           <div class="field">
-            <label for="email">Email <span class="hint">— use this same email on the payment page</span></label>
+            <label for="email">Email <span class="hint">(use this same email on the payment page)</span></label>
             <input type="email" id="email" name="email" autocomplete="email" inputmode="email" placeholder="you@email.com" required>
           </div>
 
@@ -184,7 +182,7 @@ em,i,cite,dfn{font-style:normal}
           </div>
 
           <div class="field">
-            <label for="addr2">Apartment, suite, unit <span class="hint">— optional</span></label>
+            <label for="addr2">Apartment, suite, unit <span class="hint">(optional)</span></label>
             <input type="text" id="addr2" name="addr2" autocomplete="shipping address-line2" placeholder="Apt 3B">
           </div>
 
@@ -217,7 +215,7 @@ em,i,cite,dfn{font-style:normal}
           </div>
 
           <div class="field">
-            <label for="phone">Phone <span class="hint">— optional, for delivery updates</span></label>
+            <label for="phone">Phone <span class="hint">(optional, for delivery updates)</span></label>
             <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="(512) 555-0134">
           </div>
 
@@ -227,7 +225,7 @@ em,i,cite,dfn{font-style:normal}
               <a href="/privacy/">Privacy Policy</a> &amp; <a href="/terms/">Terms</a>. Use my address to ship my order and email me about it.</span>
           </label>
 
-          <button type="submit" class="submit" id="submitBtn">Continue to payment — $24 →</button>
+          <button type="submit" class="submit" id="submitBtn">Continue to payment for $24 →</button>
           <p class="err" id="formErr" role="alert"></p>
           <small class="fine">Next page is a secure Stripe checkout. Nothing is charged until you finish there. <a href="/shipping-returns/">Shipping &amp; Returns</a></small>
         </form>
@@ -236,7 +234,7 @@ em,i,cite,dfn{font-style:normal}
       <aside>
         <div class="receipt">
           <div class="rh">Your order</div>
-          <div class="line"><span>Lip Pod — Wearable Gloss Case<br><small style="color:var(--mute)">Founder preorder</small></span> <b>$24</b></div>
+          <div class="line"><span>Lip Pod: Wearable Gloss Case<br><small style="color:var(--mute)">Founder preorder</small></span> <b>$24</b></div>
           <div class="line"><span>Shipping</span> <b>Free</b></div>
           <div class="tot"><span>Total today</span><span>$24</span></div>
           <ul>
@@ -246,7 +244,7 @@ em,i,cite,dfn{font-style:normal}
             <li><i>◆</i> <span>We currently ship within the United States.</span></li>
           </ul>
         </div>
-        <div class="note"><b>Why two steps?</b> The payment page only asks for your email and card — it has no address field. Rather than chase you for it later, we ask here. Use the <b>same email</b> on both pages so we can match your address to your order.</div>
+        <div class="note"><b>Why two steps?</b> The payment page only asks for your email and card. It has no address field. Rather than chase you for it later, we ask here. Use the <b>same email</b> on both pages so we can match your address to your order.</div>
       </aside>
 
     </div>
@@ -309,7 +307,7 @@ em,i,cite,dfn{font-style:normal}
     err.innerHTML = msg + (allowSkip ? ' <span class="again" id="skipBtn">Continue to payment anyway →</span>' : '');
     err.classList.add('show');
     btn.disabled = false;
-    btn.textContent = 'Continue to payment — $24 →';
+    btn.textContent = 'Continue to payment for $24 →';
     var s = qs('skipBtn');
     if(s) s.addEventListener('click', function(){ location.href = PAY_URL; });
   }
@@ -328,15 +326,15 @@ em,i,cite,dfn{font-style:normal}
     var phoneRaw = (qs('phone').value || '').trim();
 
     if(name.length < 2){ return fail('We need a name for the shipping label.'); }
-    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){ return fail('That email doesn’t look right — mind checking it?'); }
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){ return fail('That email doesn’t look right. Mind checking it?'); }
     if(addr1.length < 4){ return fail('Please add your street address.'); }
     if(city.length < 2){ return fail('Please add your city.'); }
     if(!state){ return fail('Please pick your state.'); }
-    if(!/^\d{5}(-\d{4})?$/.test(zip)){ return fail('That ZIP doesn’t look right — 5 digits, like 78701.'); }
+    if(!/^\d{5}(-\d{4})?$/.test(zip)){ return fail('That ZIP doesn’t look right. 5 digits, like 78701.'); }
     if(!qs('agree').checked){ return fail('Please tick the box so we can ship to you and email you about the order.'); }
 
     var phone = e164(phoneRaw);
-    if(phoneRaw && !phone){ return fail('That phone number doesn’t look right — use a 10-digit US number, or leave it blank.'); }
+    if(phoneRaw && !phone){ return fail('That phone number doesn’t look right. Use a 10-digit US number, or leave it blank.'); }
 
     btn.disabled = true;
     btn.textContent = 'Saving your address…';
@@ -409,7 +407,7 @@ em,i,cite,dfn{font-style:normal}
         if(attempts < 2){
           fail('We couldn’t save your address just then. Tap the button to try again.');
         } else {
-          fail('Your address still isn’t saving — that’s on us, not you. Email it to <a href="mailto:hello@savageskincare.com?subject=My%20Lip%20Pod%20shipping%20address" style="color:var(--neon);text-decoration:underline">hello@savageskincare.com</a> and we\'ll add it by hand.', true);
+          fail('Your address still isn’t saving. That’s on us, not you. Email it to <a href="mailto:hello@savageskincare.com?subject=My%20Lip%20Pod%20shipping%20address" style="color:var(--neon);text-decoration:underline">hello@savageskincare.com</a> and we\'ll add it by hand.', true);
         }
       });
     });

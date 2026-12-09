@@ -28,18 +28,18 @@ const CSS = `
   animation:cookieUp .3s cubic-bezier(.2,.7,.3,1)}
 .cookie-inner{max-width:1180px;margin:0 auto;padding:16px 24px;
   display:flex;align-items:center;gap:24px;flex-wrap:wrap}
-.cookie-bar-text{flex:1 1 340px;margin:0;font-size:13.5px;line-height:1.55;color:#4a4858}
-.cookie-bar-text b{color:#0a0a14;font-weight:700}
-.cookie-bar-text a{color:#ff2d95;text-decoration:underline}
+.cookie-bar-text{flex:1 1 340px;margin:0;font-size:13.5px;line-height:1.55;color:#5A4045}
+.cookie-bar-text b{color:#2A1519;font-weight:700}
+.cookie-bar-text a{color:#B0505B;text-decoration:underline}
 .cookie-bar-actions{display:flex;gap:10px;flex:0 0 auto}
 .cookie-btn{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;
   padding:13px 22px;border-radius:999px;font-family:'Schibsted Grotesk',system-ui,-apple-system,sans-serif;
   font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;cursor:pointer;
   transition:background .15s ease,color .15s ease,transform .15s ease}
-.cookie-btn:focus-visible{outline:2px solid #ff2d95;outline-offset:3px}
-.cookie-btn-ghost{background:#fff;color:#0a0a14;border:1.5px solid rgba(10,10,18,.22)}
-.cookie-btn-ghost:hover{background:#f7f3ed;transform:translateY(-1px)}
-.cookie-btn-primary{background:#ff2d95;color:#fff;border:1.5px solid #ff2d95}
+.cookie-btn:focus-visible{outline:2px solid #B0505B;outline-offset:3px}
+.cookie-btn-ghost{background:#fff;color:#2A1519;border:1.5px solid rgba(10,10,18,.22)}
+.cookie-btn-ghost:hover{background:#F7EAE4;transform:translateY(-1px)}
+.cookie-btn-primary{background:#B0505B;color:#fff;border:1.5px solid #B0505B}
 .cookie-btn-primary:hover{background:#e81b80;transform:translateY(-1px)}
 @keyframes cookieUp{from{opacity:0;transform:translateY(100%)}to{opacity:1;transform:none}}
 @media (max-width:760px){
@@ -125,7 +125,7 @@ function openBanner() {
   bar.setAttribute('aria-label', 'Cookie consent');
   bar.innerHTML = `
     <div class="cookie-inner">
-      <p class="cookie-bar-text"><b>Cookies.</b> Essential ones keep the site running. With your OK we'd also use analytics and advertising cookies, so we can see what's working instead of guessing. Your call — here's the <a href="/cookies/">Cookie Policy</a>.</p>
+      <p class="cookie-bar-text"><b>Cookies.</b> Essential ones keep the site running. With your OK we'd also use analytics and advertising cookies, so we can see what's working instead of guessing. Your call. Here's the <a href="/cookies/">Cookie Policy</a>.</p>
       <div class="cookie-bar-actions">
         <button type="button" class="cookie-btn cookie-btn-ghost" data-cookie-decline>Essential only</button>
         <button type="button" class="cookie-btn cookie-btn-primary" data-cookie-accept>Accept all</button>

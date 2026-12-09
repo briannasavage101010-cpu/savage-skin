@@ -222,7 +222,9 @@ narrow "teen skin only" framing.
 
 ## 7. Per-product accent colors (used in code + packshots)
 
-- Lip Pod `#D4537E` (the only live SKU). Shelved face accents, kept for reference only: cleanser `#1D9E75`, toner `#7F77DD`, Power Fix `#EF9F27`, moisturizer `#378ADD`.
+- Lip Pod `#B0505B` (the only live SKU), the deep rose of the gloss tube in the renders. Changed from
+  `#D4537E` on 2026-12-09, when the site palette moved off hot pink to the product's own colours:
+  blush ground `#F7EAE4`, garnet ink `#2A1519`, rose-gold `#A9705F`, light gloss `#F0B5B4`. Shelved face accents, kept for reference only: cleanser `#1D9E75`, toner `#7F77DD`, Power Fix `#EF9F27`, moisturizer `#378ADD`.
 
 ## 8. How to work with the founder
 

@@ -81,18 +81,26 @@ No framework. No TypeScript. No CSS framework. Pure vanilla. Keep it that way un
 - Type is one family, **Schibsted Grotesk** (headlines 800, body 400, labels 600 caps). Emphasis words
   in headlines go pink via `<em>`, upright, never italic. Don't bring back Fraunces, Inter, JetBrains Mono,
   italics, glow shadows, or "/ " / "// " label prefixes (changed 2026-11-18 to stop the site reading as AI-made).
+- **No em dashes in anything a visitor sees** (copy, titles, meta, alt text, JSON-LD, on-screen JS strings).
+  Use a period, comma, colon or parentheses instead; price buttons read "Preorder for $24". And **no
+  blinking or pulsing dots** on badges. Both removed site-wide 2026-12-09 after a reviewer said they read
+  as AI-made.
 
 > Note: earlier versions of this file told you to ban "savage attitude" copy and to write "peer-reviewed /
 > designed for teen skin." That guidance is RETIRED — see BRAND_BRAIN.md §4.
 
 ## Colors (site CSS variables)
 
-- `--bg` `#06060a` — page background
-- `--neon` `#ff2d95` — primary accent (magenta-pink)
-- `--cyan` `#00f0ff` — secondary accent
-- `--violet` `#b026ff` — tertiary accent
-- `--gold` `#e5c26b` — premium accent (use sparingly)
-- `--bone` `#f2f1ec` — primary text
+Since 2026-12-09 every colour comes from the Lip Pod renders (a reviewer said the hot pink didn't match
+the gloss). Hot pink `#ff2d95` is retired; don't bring it back. Shared `src/styles.css` (inner pages):
+
+- `--bg` `#F7EAE4`: page ground, the renders' blush backdrop
+- `--bone` `#2A1519`: primary text (garnet); `--bone-dim` `#5A4045`; `--mute` `#6E5156`
+- `--neon` `#B0505B`: accent, the gloss tube's deep rose (white text on it 5.1:1); name kept so nothing breaks
+- `--cyan` `#F0B5B4`: light gloss; `--violet` `#A9705F`: rose-gold hardware; `--gold` `#e5c26b` (rare)
+
+The homepage (`index.html`) carries its own variables: `--sweep`, `--garnet`, `--rose`, `--gloss`, and
+`--pink` `#C0606A` / `--pink-ink` `#9C4650` (gloss rose for marks and text).
 
 (Per-product accent hexes for packshots/PDP are in BRAND_BRAIN.md §7.)
 

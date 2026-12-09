@@ -67,8 +67,9 @@ void main() {
   float core = pow(nh, 46.0);                        // the bright band along the edge facing the light
   float sheen = pow(nh, 9.0);                        // the soft wet sheen over the whole film
   float shoulder = pow(clamp(length(s), 0.0, 1.0), 2.0);
-  // sheer pink, a little deeper where the film is thick; the letters show through it
-  vec3 tint = mix(vec3(0.95, 0.56, 0.64), vec3(0.83, 0.36, 0.48), smoothstep(0.25, 0.62, th));
+  // sheer rose sampled from the Lip Pod's gloss tube in the renders (#E3A19E), a little deeper
+  // where the film is thick; the letters show through it
+  vec3 tint = mix(vec3(0.92, 0.60, 0.60), vec3(0.77, 0.38, 0.41), smoothstep(0.25, 0.62, th));
   float a = cov * (0.2 + 0.16 * smoothstep(0.1, 0.6, th));
   float g = cov * (core * 1.2 + sheen * 0.15 + shoulder * 0.08);
   float sa = shade * 0.07;
