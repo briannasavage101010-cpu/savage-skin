@@ -38,6 +38,9 @@ nav.top{position:sticky;top:0;z-index:100;display:flex;align-items:center;justif
 .nav-links{display:flex;gap:26px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-family:var(--mono);color:var(--dim);font-weight:600}
 .nav-links a:hover{color:var(--ink)}
 @media(max-width:760px){.nav-links{display:none}}
+/* Tablet widths: the longer "Savage/Skincare" wordmark plus the full link row ran
+   into each other around 768px, so tighten the link spacing there. */
+@media(max-width:900px){.nav-links{gap:16px}}
 
 section{padding:56px 0}
 .eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--neon);font-weight:600}
@@ -132,7 +135,7 @@ em,i,cite,dfn{font-style:normal}
 <div class="layer">
 
 <nav class="top" aria-label="Primary">
-  <a href="/" class="brand" aria-label="Savage Skin home"><span class="mark" aria-hidden="true"></span><span>Savage<em>/</em>Skin</span></a>
+  <a href="/" class="brand" aria-label="Savage Skincare home"><span class="mark" aria-hidden="true"></span><span>Savage<em>/</em>Skincare</span></a>
   <div class="nav-links">
     <a href="/">Home</a>
     <a href="/shop/">Product</a>

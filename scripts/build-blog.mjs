@@ -152,7 +152,7 @@ function makeCover(title, category) {
   <rect x="14" y="14" width="1172" height="602" rx="20" fill="none" stroke="#0a0a14" stroke-opacity="0.08"/>
   <text x="80" y="120" font-family="'JetBrains Mono', monospace" font-size="22" letter-spacing="6" fill="#d81f7a">/ ${esc(category.toUpperCase())}</text>
   <text font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="500" fill="#0a0a14">${tspans}</text>
-  <text x="80" y="560" font-family="Georgia, serif" font-size="26" fill="#0a0a14">Savage<tspan fill="#ff2d95">/</tspan>Skin</text>
+  <text x="80" y="560" font-family="Georgia, serif" font-size="26" fill="#0a0a14">Savage<tspan fill="#ff2d95">/</tspan>Skincare</text>
 </svg>`;
 }
 
@@ -161,7 +161,7 @@ const FONTS = `<link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&display=swap" rel="stylesheet">`;
 
 const NAV = `<nav class="top">
-  <a href="/" class="brand magnetic"><span class="mark"></span><span>Savage<em style="font-style:normal;color:var(--neon)">/</em>Skin</span></a>
+  <a href="/" class="brand magnetic"><span class="mark"></span><span>Savage<em style="font-style:normal;color:var(--neon)">/</em>Skincare</span></a>
   <div class="nav-links">
     <a href="/" class="magnetic">Home</a>
     <a href="/shop/" class="magnetic">Product</a>
@@ -176,7 +176,7 @@ const NAV = `<nav class="top">
 const FOOTER = `<footer>
   <div class="foot-grid">
     <div class="foot-brand">
-      <h3>Savage<em style="font-style:normal;color:var(--neon)">/</em>Skin</h3>
+      <h3>Savage<em style="font-style:normal;color:var(--neon)">/</em>Skincare</h3>
       <p>The Lip Pod — a wearable, refillable gloss. Clean, plant-based ingredients, every one in plain English on the label. Results vary. Not medical advice.</p>
     </div>
     <div class="foot"><h5>Products</h5><ul>

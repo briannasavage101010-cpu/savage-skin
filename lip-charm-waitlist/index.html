@@ -61,6 +61,14 @@ nav.top{position:sticky;top:0;z-index:100;display:flex;align-items:center;justif
   .nav-toggle{display:flex}
   .nav-cta{display:none}
 }
+/* Tablet widths (761-900px): the wordmark, the full link row and the "Join the waitlist" button did
+   not fit side by side (the row ran off screen), worse with the longer
+   "Savage/Skincare". Tighten the links and size the wordmark like the other pages. */
+@media(min-width:761px) and (max-width:900px){
+  .nav-links{gap:14px;letter-spacing:.05em}
+  nav.top .brand{font-size:17px;gap:9px}
+  nav.top .brand .mark{width:26px;height:26px}
+}
 
 /* ---- hero ---- */
 .charm-head{padding:52px 0 10px;text-align:center;max-width:720px;margin:0 auto}
@@ -139,7 +147,7 @@ em,i,cite,dfn{font-style:normal}
 <div class="layer">
 
 <nav class="top" id="nav" aria-label="Primary">
-  <a href="/" class="brand" aria-label="Savage Skin home"><span class="mark" aria-hidden="true"></span><span>Savage<em>/</em>Skin</span></a>
+  <a href="/" class="brand" aria-label="Savage Skincare home"><span class="mark" aria-hidden="true"></span><span>Savage<em>/</em>Skincare</span></a>
   <div class="nav-links" id="navLinks">
     <a href="/">Home</a>
     <a href="/shop/">Product</a>
@@ -209,7 +217,7 @@ em,i,cite,dfn{font-style:normal}
 <footer>
   <div class="wrap">
     <div class="foot-row">
-      <a href="/" class="brand" style="font-size:17px"><span class="mark" style="width:24px;height:24px" aria-hidden="true"></span><span>Savage<em>/</em>Skin</span></a>
+      <a href="/" class="brand" style="font-size:17px"><span class="mark" style="width:24px;height:24px" aria-hidden="true"></span><span>Savage<em>/</em>Skincare</span></a>
       <div class="foot-links">
         <a href="/shop/">Product</a><a href="/faq/">FAQ</a><a href="/shipping-returns/">Shipping &amp; Returns</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/cookies/">Cookies</a>
       </div>

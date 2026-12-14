@@ -286,6 +286,12 @@ section{position:relative;padding:160px 40px;z-index:5}
 .ritual-safety{margin-top:28px;font-family:var(--mono);font-size:12px;line-height:1.7;letter-spacing:0;color:var(--bone-dim);max-width:760px}
 @media (max-width:900px){.ritual-grid,.ritual-grid.ritual-grid-3{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:400px){nav.top{padding:14px 14px}.brand{font-size:15.5px}.nav-cart{font-size:9.5px;padding:8px 11px}}
+/* The wordmark reads "Savage/Skincare" (2026-12-13), 4 letters longer than the old
+   "Savage/Skin". On phones it ran into the Preorder button (overlap at 360px and
+   401-420px), so shrink it a touch and drop the extra space before the menu button.
+   Checked with no overlap from 348px to 1440px. */
+@media (max-width:440px){.brand{font-size:clamp(14px,3.75vw,16px)}.nav-cart{margin-right:0}}
+@media (max-width:360px){nav.top{padding-left:10px;padding-right:10px}.brand{gap:7px}.brand .mark{width:22px;height:22px}}
 @media (max-width:520px){.ritual-grid,.ritual-grid.ritual-grid-3{grid-template-columns:1fr}}
 .step{position:relative;padding:30px 26px;border:1px solid var(--line);border-radius:18px;background:#fff;overflow:hidden;transition:transform .35s, border-color .35s, box-shadow .35s}
 .step:hover{border-color:var(--line-2);transform:translateY(-4px);box-shadow:0 9px 26px rgba(10,10,18,.036)}

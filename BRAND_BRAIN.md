@@ -183,8 +183,11 @@ narrow "teen skin only" framing.
   meta and Open Graph tags, alt text, structured data, emails and ads. Leave Shopify handles, URLs and
   the repo name (`savage-skin`) as they are. Older notes in this file still say "Savage Skin"; they
   predate this rule.
-  Open question for Brianna: the nav wordmark on every page still reads "Savage/Skin" (`.brand`).
-  Nobody has changed it yet. Ask her before touching it.
+  **Logo: DECIDED 2026-12-13, Brianna: change it.** The wordmark reads "Savage/Skincare" in the menu bar
+  on every page, in the footers that show it, and on the blog cover images (`scripts/build-blog.mjs`). On phones and
+  tablets it is sized down slightly so it never runs into the Preorder button. Not changed yet: the
+  Shopify storefront, `/logo.png` (favicon and logo image), the share images, and the "SAVAGE / SKIN"
+  label on the drawn bottle in `src/svg-bottle.js`.
 - **No blinking or pulsing pink dot**, anywhere on the site.
 - **No em dashes** (the character or `&mdash;`) in customer-facing copy. Use a comma, a period, a
   colon or "·" instead.
