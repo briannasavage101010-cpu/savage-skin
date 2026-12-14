@@ -88,7 +88,7 @@ function renderDescription(live) {
 function renderHowToUse() {
   const usage = {
     'lip-pod-wearable-gloss-case': [
-      ['Wear it', 'Clip the Pod to your phone strap, your bag or your wrist. That is the whole trick — it stays on you.'],
+      ['Wear it', 'Clip the Pod to your phone strap, your bag or your wrist. That is the whole trick: it stays on you.'],
       ['Use it', 'Swipe on whenever. The tube snaps back into the case magnetically, so the two halves stay together.'],
       ['Refill it', 'When the tube runs out, swap it and keep the case. One refill ships in the box; extras come in $11 packs of three.'],
     ],
@@ -185,7 +185,7 @@ function boot() {
   // Custom pages own their <title> + meta description; only JS-rendered pages
   // get them filled in from the static catalog.
   if (!custom) {
-    document.title = `${STATIC.name} — Savage Skin`;
+    document.title = `${STATIC.name} · Savage Skincare`;
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) metaDesc.setAttribute('content', STATIC.desc);
   }

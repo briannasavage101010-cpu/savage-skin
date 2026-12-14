@@ -170,14 +170,14 @@ const NAV = `<nav class="top">
     <a href="/founders/" class="magnetic">Story</a>
     <a href="/faq/" class="magnetic">FAQ</a>
   </div>
-  <a href="https://savageskincare-store.myshopify.com/cart/53828394680685:1" class="nav-cart">Preorder &mdash; $24</a>
+  <a href="https://savageskincare-store.myshopify.com/cart/53828394680685:1" class="nav-cart">Preorder, $24</a>
 </nav>`;
 
 const FOOTER = `<footer>
   <div class="foot-grid">
     <div class="foot-brand">
       <h3>Savage<em style="font-style:normal;color:var(--neon)">/</em>Skincare</h3>
-      <p>The Lip Pod — a wearable, refillable gloss. Clean, plant-based ingredients, every one in plain English on the label. Results vary. Not medical advice.</p>
+      <p>The Lip Pod: a wearable, refillable gloss. Clean, plant-based ingredients, every one in plain English on the label. Results vary. Not medical advice.</p>
     </div>
     <div class="foot"><h5>Products</h5><ul>
       <li><a href="/products/lip-pod/">Lip Pod</a></li>
@@ -189,7 +189,7 @@ const FOOTER = `<footer>
     <div class="foot"><h5>Connect</h5><ul><li><a href="https://www.instagram.com/savageskincare_4teens/" target="_blank" rel="noopener noreferrer">Instagram</a></li><li><a href="mailto:hello@savageskincare.com">hello@savageskincare.com</a></li></ul></div>
   </div>
   <div class="foot-bottom">
-    <div>© 2026 Savage Skin — All rights reserved</div>
+    <div>© 2026 Savage Skincare · All rights reserved</div>
     <ul class="foot-policies" aria-label="Legal policies">
       <li><a href="/privacy/">Privacy</a></li>
       <li><a href="/terms/">Terms</a></li>
@@ -218,7 +218,7 @@ function postPage(p) {
     author: { '@type': 'Person', name: AUTHOR, url: `${SITE}/founders/` },
     publisher: {
       '@type': 'Organization',
-      name: 'Savage Skin',
+      name: 'Savage Skincare',
       logo: { '@type': 'ImageObject', url: `${SITE}/logo.png` },
     },
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
@@ -261,7 +261,7 @@ function postPage(p) {
 <link rel="canonical" href="${url}" />
 <meta name="author" content="${AUTHOR}" />
 <meta property="og:type" content="article" />
-<meta property="og:site_name" content="Savage Skin" />
+<meta property="og:site_name" content="Savage Skincare" />
 <meta property="og:title" content="${esc(p.titleTag)}" />
 <meta property="og:description" content="${esc(p.metaDesc)}" />
 <meta property="og:url" content="${url}" />
@@ -303,7 +303,7 @@ ${NAV}
       <div class="reveal"><div class="section-tag">${esc(p.category)}</div></div>
       <h1 class="content-title reveal d1">${esc(p.title)}</h1>
       <div class="post-meta reveal d2">
-        <span>By <strong>${AUTHOR}</strong>, Founder of Savage Skin</span>
+        <span>By <strong>${AUTHOR}</strong>, Founder of Savage Skincare</span>
         <span class="post-dot">·</span>
         <time datetime="${p.date}">${humanDate(p.date)}</time>
         <span class="post-dot">·</span>
@@ -370,17 +370,17 @@ function indexPage(posts) {
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>The Savage Skin Journal — Lip Care & Teen Skincare Guides</title>
-<meta name="description" content="Honest, derm-informed guides on lip care and teen skincare — chapped lips, lip plumpers, first routines, actives, and clearing acne without wrecking your skin." />
+<title>The Savage Skincare Journal · Lip Care & Teen Skincare Guides</title>
+<meta name="description" content="Honest, derm-informed guides on lip care and teen skincare: chapped lips, lip plumpers, first routines, actives, and clearing acne without wrecking your skin." />
 <link rel="canonical" href="${url}" />
 <meta property="og:type" content="website" />
-<meta property="og:site_name" content="Savage Skin" />
-<meta property="og:title" content="The Savage Skin Journal — Lip Care & Teen Skincare Guides" />
+<meta property="og:site_name" content="Savage Skincare" />
+<meta property="og:title" content="The Savage Skincare Journal · Lip Care & Teen Skincare Guides" />
 <meta property="og:description" content="Honest, derm-informed guides on lip care and teen skincare that actually work." />
 <meta property="og:url" content="${url}" />
 <meta property="og:image" content="${OG_IMAGE}" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="The Savage Skin Journal" />
+<meta name="twitter:title" content="The Savage Skincare Journal" />
 <meta name="twitter:description" content="Honest, derm-informed guides on lip care and teen skincare that actually work." />
 <meta name="twitter:image" content="${OG_IMAGE}" />
 <link rel="icon" type="image/png" href="/logo.png" />
@@ -410,7 +410,7 @@ ${NAV}
       <div class="blog-head content-narrow">
         <div class="reveal"><div class="section-tag">The Journal</div></div>
         <h1 class="content-title reveal d1">Skincare for your lips, <em>decoded.</em></h1>
-        <p class="content-lead reveal d2">Honest, science-backed guides on lip care and teen skincare — what actually works, what's a waste, and how to do it without wrecking your skin.</p>
+        <p class="content-lead reveal d2">Honest, science-backed guides on lip care and teen skincare: what actually works, what's a waste, and how to do it without wrecking your skin.</p>
       </div>
       <div class="blog-grid">
 ${cards}

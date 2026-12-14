@@ -32,7 +32,7 @@ export const PRODUCTS = [
     step: '01 · LIPS',
     tag: 'Hero',
     name: 'Lip Pod',
-    desc: 'A refillable gloss tube that snaps into a jewelry-grade case and clips to your phone, your bag, or your wrist — so you stop losing it.',
+    desc: 'A refillable gloss tube that snaps into a jewelry-grade case and clips to your phone, your bag, or your wrist, so you stop losing it.',
     size: '1.5 ml · Refillable',
     price: '$32',
     sale: '$24',
