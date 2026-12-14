@@ -125,7 +125,7 @@ function openBanner() {
   bar.setAttribute('aria-label', 'Cookie consent');
   bar.innerHTML = `
     <div class="cookie-inner">
-      <p class="cookie-bar-text"><b>Cookies.</b> Essential ones keep the site running. With your OK we'd also use analytics and advertising cookies, so we can see what's working instead of guessing. Your call — here's the <a href="/cookies/">Cookie Policy</a>.</p>
+      <p class="cookie-bar-text"><b>Cookies.</b> Essential ones keep the site running. With your OK we'd also use analytics and advertising cookies, so we can see what's working instead of guessing. Your call. Here's the <a href="/cookies/">Cookie Policy</a>.</p>
       <div class="cookie-bar-actions">
         <button type="button" class="cookie-btn cookie-btn-ghost" data-cookie-decline>Essential only</button>
         <button type="button" class="cookie-btn cookie-btn-primary" data-cookie-accept>Accept all</button>

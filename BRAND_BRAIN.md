@@ -7,7 +7,7 @@ HERE — do not scatter brand decisions into code comments, prompt docs, or one 
 > Claude Code loads this automatically via the `@BRAND_BRAIN.md` import at the top of `CLAUDE.md`.
 > Cowork loads it because the project instructions point here.
 
-Last updated: 2026-08-31
+Last updated: 2026-12-13
 
 ---
 
@@ -177,6 +177,17 @@ real percentages over vague adjectives where the actives are genuinely there.
 **DON'T:** fear or disease/medical claims · **"peer-reviewed"** (overclaim — remove everywhere) ·
 fake hype or invented social proof · soft influencer fluff ("luxurious self-care moment," "treat yourself") ·
 narrow "teen skin only" framing.
+
+**SITE COPY RULES (added 2026-12-13, from Brianna's Lip Pod brief; they apply to anything a customer sees):**
+- **The brand is "Savage Skincare". Never write "Savage Skin".** That covers page copy, the `<title>`,
+  meta and Open Graph tags, alt text, structured data, emails and ads. Leave Shopify handles, URLs and
+  the repo name (`savage-skin`) as they are. Older notes in this file still say "Savage Skin"; they
+  predate this rule.
+  Open question for Brianna: the nav wordmark on every page still reads "Savage/Skin" (`.brand`).
+  Nobody has changed it yet. Ask her before touching it.
+- **No blinking or pulsing pink dot**, anywhere on the site.
+- **No em dashes** (the character or `&mdash;`) in customer-facing copy. Use a comma, a period, a
+  colon or "·" instead.
 
 > RETIRED guidance (do not follow): the old CLAUDE.md banned "savage attitude / glow loud / stay feral"
 > and pushed "peer-reviewed science / designed for teen skin." That is reversed now — bold attitude is
